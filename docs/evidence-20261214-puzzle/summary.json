@@ -1,0 +1,298 @@
+{
+  "run": "run-20261214T074957.985008Z-puzzle-main",
+  "max_update": {
+    "ended_at_utc": "2026-12-14T07:52:14.488581+00:00",
+    "start_elapsed_s": 133.92768411699944,
+    "end_elapsed_s": 136.2089954539988,
+    "wall_ms": 2281.3113369993516,
+    "thread_cpu_ms": 163.4427219999992,
+    "process_cpu_ms": 170.90171600000303,
+    "non_cpu_wall_ms": 2117.8686149993523,
+    "line": 660,
+    "cgroup_cpu_end": {
+      "path": "/user.slice/user-1000.slice/user@1000.service/app.slice/crow-pyxelbasic-monitor.service",
+      "cpu_max": "75000 100000",
+      "cpu_stat": {
+        "usage_usec": 3869651711,
+        "user_usec": 3674382499,
+        "system_usec": 195269212,
+        "nice_usec": 3581371000,
+        "core_sched.force_idle_usec": 0,
+        "nr_periods": 97459,
+        "nr_throttled": 21171,
+        "throttled_usec": 421072232,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "read_started_perf_s": 9780.446418783,
+      "read_ended_perf_s": 9780.446841989
+    },
+    "thread_schedstat_end": {
+      "runtime_ns": 75589441346,
+      "runqueue_wait_ns": 56212910897,
+      "timeslices": 13754,
+      "read_started_perf_s": 9780.446844846,
+      "read_ended_perf_s": 9780.446909596
+    },
+    "note": "Non-CPU wall time includes blocking/preemption; not a cause attribution."
+  },
+  "before_sample": {
+    "at_utc": "2026-12-14T07:52:12.196430+00:00",
+    "elapsed_s": 133.91610428499916,
+    "cpu_s": 75.582761327,
+    "rss_bytes": 138629120,
+    "mode": "RUN",
+    "update_count": 669,
+    "draw_count": 587,
+    "cgroup_cpu": {
+      "path": "/user.slice/user-1000.slice/user@1000.service/app.slice/crow-pyxelbasic-monitor.service",
+      "cpu_max": "75000 100000",
+      "cpu_stat": {
+        "usage_usec": 3869476274,
+        "user_usec": 3674224776,
+        "system_usec": 195251498,
+        "nice_usec": 3581205000,
+        "core_sched.force_idle_usec": 0,
+        "nr_periods": 97438,
+        "nr_throttled": 21171,
+        "throttled_usec": 421072232,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "read_started_perf_s": 9778.154350392,
+      "read_ended_perf_s": 9778.154646602
+    },
+    "thread_schedstat": {
+      "runtime_ns": 75424476357,
+      "runqueue_wait_ns": 54141167107,
+      "timeslices": 13676,
+      "read_started_perf_s": 9778.154649085,
+      "read_ended_perf_s": 9778.154729479
+    },
+    "timing_retained": {
+      "update": 669,
+      "draw": 587,
+      "frame_interval": 669
+    },
+    "vm_state": "RUN",
+    "line": 660,
+    "gfx_queue": 0,
+    "audio_queue": 0,
+    "gosub_depth": 0,
+    "for_depth": 0,
+    "max_update_ms": 1980.3964719994838,
+    "max_draw_ms": 7.2377489996142685,
+    "max_frame_ms": 1076.2274919998163
+  },
+  "window_s": 2.292891168999631,
+  "quota_delta": {
+    "nr_throttled": 0,
+    "throttled_usec": 0
+  },
+  "sched_delta": {
+    "runtime_ns": 164964989,
+    "runqueue_wait_ns": 2071743790
+  },
+  "retained_completed": [
+    {
+      "run": "run-20261214T020119.880650Z-audio-cycle-main",
+      "elapsed": 1200.0138802961446,
+      "samples_match": true,
+      "update_max_ms": 5.012771114706993,
+      "thread_alive": false,
+      "rss_late_delta": 0.0
+    },
+    {
+      "run": "run-20261214T022124.118043Z-audio-cycle-thread",
+      "elapsed": 1200.0574435573071,
+      "samples_match": true,
+      "update_max_ms": 4.711186978965998,
+      "thread_alive": false,
+      "rss_late_delta": 4096.0
+    },
+    {
+      "run": "run-20261214T024128.409553Z-puzzle-main",
+      "elapsed": 1200.0277666589245,
+      "samples_match": true,
+      "update_max_ms": 589.7504631429911,
+      "thread_alive": false,
+      "rss_late_delta": 0.0
+    },
+    {
+      "run": "run-20261214T030132.616238Z-cube-main",
+      "elapsed": 1200.0053347521462,
+      "samples_match": true,
+      "update_max_ms": 41.040406096726656,
+      "thread_alive": false,
+      "rss_late_delta": 0.0
+    },
+    {
+      "run": "run-20261214T032136.944977Z-idle-no-capture",
+      "elapsed": 1200.0115214833058,
+      "samples_match": true,
+      "update_max_ms": 0.9414157830178738,
+      "thread_alive": false,
+      "rss_late_delta": 0.0
+    },
+    {
+      "run": "run-20261214T034141.176826Z-idle",
+      "elapsed": 1200.0090679419227,
+      "samples_match": true,
+      "update_max_ms": 0.9665321558713913,
+      "thread_alive": false,
+      "rss_late_delta": 0.0
+    },
+    {
+      "run": "run-20261214T040145.405373Z-particle-main",
+      "elapsed": 1200.031747572124,
+      "samples_match": true,
+      "update_max_ms": 277.54668705165386,
+      "thread_alive": false,
+      "rss_late_delta": 0.0
+    },
+    {
+      "run": "run-20261214T042149.672066Z-particle-thread",
+      "elapsed": 1200.046349672135,
+      "samples_match": true,
+      "update_max_ms": 5.458892788738012,
+      "thread_alive": false,
+      "rss_late_delta": 0.0
+    },
+    {
+      "run": "run-20261214T044154.168807Z-audio-cycle-main",
+      "elapsed": 1200.0114009771496,
+      "samples_match": true,
+      "update_max_ms": 4.92111686617136,
+      "thread_alive": false,
+      "rss_late_delta": 0.0
+    },
+    {
+      "run": "run-20261214T050924.378429Z-puzzle-main",
+      "elapsed": 1200.114953367,
+      "samples_match": true,
+      "update_max_ms": 1226.3330080000117,
+      "thread_alive": false,
+      "rss_late_delta": 0.0
+    },
+    {
+      "run": "run-20261214T052929.384349Z-cube-main",
+      "elapsed": 1200.011485785,
+      "samples_match": true,
+      "update_max_ms": 100.42850200011344,
+      "thread_alive": false,
+      "rss_late_delta": 0.0
+    },
+    {
+      "run": "run-20261214T054933.514595Z-idle-no-capture",
+      "elapsed": 1200.0060053890002,
+      "samples_match": true,
+      "update_max_ms": 4.705642999851989,
+      "thread_alive": false,
+      "rss_late_delta": 0.0
+    },
+    {
+      "run": "run-20261214T060937.479212Z-idle",
+      "elapsed": 1200.0024441749997,
+      "samples_match": true,
+      "update_max_ms": 5.369563000385824,
+      "thread_alive": false,
+      "rss_late_delta": 0.0
+    },
+    {
+      "run": "run-20261214T062941.427044Z-particle-main",
+      "elapsed": 1200.042793603,
+      "samples_match": true,
+      "update_max_ms": 270.70732999982283,
+      "thread_alive": false,
+      "rss_late_delta": 0.0
+    },
+    {
+      "run": "run-20261214T064945.701389Z-particle-thread",
+      "elapsed": 1200.0689353460002,
+      "samples_match": true,
+      "update_max_ms": 9.3114549999882,
+      "thread_alive": false,
+      "rss_late_delta": 0.0
+    },
+    {
+      "run": "run-20261214T070949.894294Z-audio-cycle-main",
+      "elapsed": 1200.0136157179995,
+      "samples_match": true,
+      "update_max_ms": 17.088952000449353,
+      "thread_alive": false,
+      "rss_late_delta": 0.0
+    },
+    {
+      "run": "run-20261214T072953.973627Z-audio-cycle-thread",
+      "elapsed": 1200.0263169210011,
+      "samples_match": true,
+      "update_max_ms": 30.059315000471543,
+      "thread_alive": false,
+      "rss_late_delta": 0.0
+    },
+    {
+      "run": "run-20261214T074957.985008Z-puzzle-main",
+      "elapsed": 1200.1629511949996,
+      "samples_match": true,
+      "update_max_ms": 2281.3113369993516,
+      "thread_alive": false,
+      "rss_late_delta": -65536.0
+    },
+    {
+      "run": "run-20261214T081002.752716Z-cube-main",
+      "elapsed": 1200.0080238280007,
+      "samples_match": true,
+      "update_max_ms": 67.28256299902569,
+      "thread_alive": false,
+      "rss_late_delta": 0.0
+    },
+    {
+      "run": "run-20261214T083006.968830Z-idle-no-capture",
+      "elapsed": 1200.0134602609996,
+      "samples_match": true,
+      "update_max_ms": 4.782250000062049,
+      "thread_alive": false,
+      "rss_late_delta": 0.0
+    },
+    {
+      "run": "run-20261214T085011.070509Z-idle",
+      "elapsed": 1200.0147783310003,
+      "samples_match": true,
+      "update_max_ms": 5.111122000016621,
+      "thread_alive": false,
+      "rss_late_delta": 0.0
+    },
+    {
+      "run": "run-20261214T091015.102454Z-particle-main",
+      "elapsed": 1200.013948138001,
+      "samples_match": true,
+      "update_max_ms": 193.35193999904732,
+      "thread_alive": false,
+      "rss_late_delta": 0
+    },
+    {
+      "run": "run-20261214T093019.305092Z-particle-thread",
+      "elapsed": 1200.0518423199992,
+      "samples_match": true,
+      "update_max_ms": 11.393189000955317,
+      "thread_alive": false,
+      "rss_late_delta": 0.0
+    },
+    {
+      "run": "run-20261214T095023.639813Z-audio-cycle-main",
+      "elapsed": 1200.0152202250028,
+      "samples_match": true,
+      "update_max_ms": 16.914442003326258,
+      "thread_alive": false,
+      "rss_late_delta": 0.0
+    },
+    {
+      "run": "run-20261214T101027.634561Z-audio-cycle-thread",
+      "elapsed": 1200.078918315001,
+      "samples_match": true,
+      "update_max_ms": 9.766037997906096,
+      "thread_alive": false,
+      "rss_late_delta": 0.0
+    }
+  ]
+}

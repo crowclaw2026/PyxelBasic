@@ -1,0 +1,21 @@
+{
+  "case": "puzzle-main",
+  "command": [
+    "/home/take/projects/spsoft/PyxelBasic/.venv/bin/python",
+    "/home/take/projects/spsoft/PyxelBasic/tools/diagnose_stall.py",
+    "--seconds",
+    "1200",
+    "--output",
+    "/home/take/.local/state/crow-pyxelbasic/runs/run-20261214T074957.985008Z-puzzle-main/result.json",
+    "--",
+    "--load",
+    "puzzle",
+    "--run"
+  ],
+  "seconds": 1200,
+  "started": 1797234597.9893808,
+  "headless": true,
+  "audio": "dummy",
+  "cpu_quota": "systemd 75% of one logical CPU",
+  "note": "Constrained Linux soak, not Windows hardware reproduction"
+}

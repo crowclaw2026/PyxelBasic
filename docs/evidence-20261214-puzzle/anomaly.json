@@ -1,0 +1,37 @@
+{
+  "case": "puzzle-main",
+  "run": "/home/take/.local/state/crow-pyxelbasic/runs/run-20261214T074957.985008Z-puzzle-main",
+  "kinds": [
+    "frame_interval-2s",
+    "update-2s"
+  ],
+  "elapsed_s": 1200.1629511949996,
+  "returncode": 0,
+  "update": {
+    "count": 7490,
+    "p50_ms": 145.72691400007898,
+    "p95_ms": 222.99437199944805,
+    "p99_ms": 307.9132139991998,
+    "max_ms": 2281.3113369993516,
+    "retained_count": 4096,
+    "quantile_scope": "last-retained-values"
+  },
+  "draw": {
+    "count": 6924,
+    "p50_ms": 0.3594865002014558,
+    "p95_ms": 0.594156999795814,
+    "p99_ms": 0.6374309996317606,
+    "max_ms": 25.933069999155123,
+    "retained_count": 4096,
+    "quantile_scope": "last-retained-values"
+  },
+  "frame_interval": {
+    "count": 7490,
+    "p50_ms": 150.94693250011915,
+    "p95_ms": 233.77900599916757,
+    "p99_ms": 317.53923499854864,
+    "max_ms": 2285.0030659992626,
+    "retained_count": 4096,
+    "quantile_scope": "last-retained-values"
+  }
+}

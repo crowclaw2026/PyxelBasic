@@ -1,0 +1,28 @@
+Python watchdog timeout (requires GIL)
+Current thread 0x00007e93c7fff6c0 (most recent call first):
+  File "/home/take/projects/spsoft/PyxelBasic/tools/diagnose_stall.py", line 49 in _run
+  File "/usr/lib/python3.12/threading.py", line 1010 in run
+  File "/usr/lib/python3.12/threading.py", line 1073 in _bootstrap_inner
+  File "/usr/lib/python3.12/threading.py", line 1030 in _bootstrap
+
+Thread 0x00007e93e5527080 (most recent call first):
+  File "/home/take/projects/spsoft/PyxelBasic/pyxelbasic/interpreter.py", line 820 in get_array
+  File "/home/take/projects/spsoft/PyxelBasic/pyxelbasic/interpreter.py", line 397 in parse_primary
+  File "/home/take/projects/spsoft/PyxelBasic/pyxelbasic/interpreter.py", line 376 in parse_unary
+  File "/home/take/projects/spsoft/PyxelBasic/pyxelbasic/interpreter.py", line 362 in parse_pow
+  File "/home/take/projects/spsoft/PyxelBasic/pyxelbasic/interpreter.py", line 343 in parse_mul
+  File "/home/take/projects/spsoft/PyxelBasic/pyxelbasic/interpreter.py", line 328 in parse_add
+  File "/home/take/projects/spsoft/PyxelBasic/pyxelbasic/interpreter.py", line 319 in parse_compare
+  File "/home/take/projects/spsoft/PyxelBasic/pyxelbasic/interpreter.py", line 316 in parse_not
+  File "/home/take/projects/spsoft/PyxelBasic/pyxelbasic/interpreter.py", line 304 in parse_and
+  File "/home/take/projects/spsoft/PyxelBasic/pyxelbasic/interpreter.py", line 295 in parse_or
+  File "/home/take/projects/spsoft/PyxelBasic/pyxelbasic/interpreter.py", line 292 in parse
+  File "/home/take/projects/spsoft/PyxelBasic/pyxelbasic/interpreter.py", line 899 in _do_assign
+  File "/home/take/projects/spsoft/PyxelBasic/pyxelbasic/interpreter.py", line 862 in execute
+  File "/home/take/projects/spsoft/PyxelBasic/pyxelbasic/interpreter.py", line 841 in step
+  File "/home/take/projects/spsoft/PyxelBasic/pyxelbasic/session.py", line 384 in run_frame
+  File "/home/take/projects/spsoft/PyxelBasic/pyxelbasic/app.py", line 165 in update
+  File "/home/take/projects/spsoft/PyxelBasic/tools/diagnose_stall.py", line 235 in update
+  File "/home/take/projects/spsoft/PyxelBasic/pyxelbasic/app.py", line 126 in run
+  File "/home/take/projects/spsoft/PyxelBasic/tools/diagnose_stall.py", line 337 in main
+  File "/home/take/projects/spsoft/PyxelBasic/tools/diagnose_stall.py", line 343 in <module>
